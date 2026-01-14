@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome | Technical Event Management System</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body, html {
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+  background: #1e1e2f; /* premium dark background */
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Banner */
+.banner {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.subtitle {
+  font-size:1.5em;
+  color:#b0b0c0;
+  margin-bottom:10px;
+}
+
+/* Heading with animated gradient colors */
+h1 {
+  font-size:3em;
+  font-weight:700;
+  margin-bottom:20px;
+  background: linear-gradient(90deg,#ff6ec7,#6a5cff,#00f2fe,#4facfe,#ffb347);
+  background-size: 600% 600%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientAnimation 6s ease infinite;
+}
+
+@keyframes gradientAnimation {
+  0%{background-position:0% 50%;}
+  20%{background-position:20% 50%;}
+  40%{background-position:40% 50%;}
+  60%{background-position:60% 50%;}
+  80%{background-position:80% 50%;}
+  100%{background-position:100% 50%;}
+}
+
+p {
+  font-size:1.2em;
+  color:#b0b0c0;
+  margin-bottom:35px;
+  line-height:1.6;
+}
+
+/* Buttons */
+.btn-group {
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+.btn-group a {
+  text-decoration:none;
+  padding:15px 40px;
+  background: linear-gradient(45deg,#4facfe,#00f2fe);
+  color:#fff;
+  border-radius:10px;
+  font-weight:600;
+  font-size:1em;
+  letter-spacing:0.5px;
+  transition: all 0.3s ease;
+}
+.btn-group a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 15px rgba(79,172,254,0.4);
+}
+
+/* Footer */
+footer {
+  text-align:center;
+  padding:20px 10px;
+  background-color:#16162a;
+  color:#b0b0c0;
+  font-size:0.9em;
+}
+
+/* Responsive */
+@media (max-width:768px){
+  .subtitle{ font-size:1.2em; }
+  h1{ font-size:2em; }
+  p{ font-size:1em; }
+  .btn-group{ flex-direction:column; }
+  .btn-group a{ width:100%; text-align:center; }
+}
+</style>
+</head>
+<body>
+
+<div class="banner">
+  <div class="banner-content">
+    <h1><div>Welcome To</div><h1>
+    <h1>Technical Event Management System</h1>
+    <p>Organize, manage, and succeed.<br>
+       A complete solution for registrations, scheduling, and seamless event coordination.</p>
+    <div class="btn-group">
+      <a href="admin_login.php">Admin</a>
+      <a href="student_login.php">Student</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  &copy; 2025 Technical Event Management System | Developed by Your Team
+</footer>
+
+</body>
+</html>
